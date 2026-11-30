@@ -5,6 +5,7 @@ final public class Plombier extends Personne {
     }
 
     public void affiche() {
-        System.out.println("Je suis " + nom + " le Plombier\n");
+        super.affiche();
+        System.out.println(" Menuisier");
     }
 }

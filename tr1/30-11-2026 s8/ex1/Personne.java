@@ -7,5 +7,6 @@ public class Personne {
     }
 
     void affiche() {
+        System.out.print("Je suis " + nom + " le");
     }
 }
