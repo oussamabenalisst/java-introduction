@@ -2,10 +2,11 @@ public class Livre {
     String title, auter, proprietaire = "";
 
     public Boolean estNeuf() {
-        return proprietaire == "";
+        return proprietaire.equals("");
     }
-    public void acheter(){
 
+    public void acheter(String p) {
+        proprietaire = p;
     }
-    
+
 }
