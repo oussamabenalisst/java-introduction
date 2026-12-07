@@ -13,11 +13,19 @@ public class Vehicule {
             this.num_porte = no;
     }
 
+    public void set_num_porte(int n) throws PorteException {
+        if (n > 5)
+            throw new PorteException("n>5");
+        else
+            this.num_porte = n;
+    }
+
     public static void main(String[] args) {
         try {
             Vehicule v = new Vehicule("null", 5);
-            Vehicule v1 = new Vehicule("test", 0);
-        } catch (IllegalArgumentException e) {
+            Vehicule v1 = new Vehicule("test", 2);
+            v1.set_num_porte(6);
+        } catch (Exception e) {
             System.out.println(e.getMessage());
         }
     }
