@@ -7,15 +7,16 @@ public class Vehicule {
             throw new IllegalArgumentException("object matricule null");
         else
             this.matricule = n;
-        if (no < 0)
-            throw new IllegalArgumentException("object matricule null");
+        if (no <= 0)
+            throw new IllegalArgumentException("object no <= 0");
         else
             this.num_porte = no;
     }
 
     public static void main(String[] args) {
         try {
-            Vehicule v = new Vehicule(null, 5);
+            Vehicule v = new Vehicule("null", 5);
+            Vehicule v1 = new Vehicule("test", 0);
         } catch (IllegalArgumentException e) {
             System.out.println(e.getMessage());
         }
